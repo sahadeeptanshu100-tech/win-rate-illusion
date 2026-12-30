@@ -1,0 +1,24 @@
+{
+ "days": 1259,
+ "stocks": 505,
+ "configs": 240,
+ "perms": 300,
+ "win_variance": {
+  "exit": 0.9839568941618193,
+  "signal": 0.006504624562723533
+ },
+ "avg_variance": {
+  "exit": 0.8834900042798859,
+  "signal": 0.05142165481424161
+ },
+ "corr_win_vs_control": 0.9939681381327946,
+ "mean_abs_win_gap": 1.1682401620446332,
+ "spearman_win_vs_edge": 0.1483272279032622,
+ "win_over_80": 23,
+ "win_over_80_losing": 3,
+ "raw_p_below_05": 124,
+ "family_p_below_05": 76,
+ "best_z": 3.9186522926997887,
+ "null_best_z_median": 2.1596370322396874,
+ "null_best_z_95": 3.216599272185621
+}
